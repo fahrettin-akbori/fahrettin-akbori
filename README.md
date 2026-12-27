@@ -3,7 +3,7 @@
 I am a **Seasoned Data Engineer** specializing in designing, building, and optimizing scalable **ETL/ELT data pipelines** and modern cloud data architectures.
 
 #### 🛠️ Tech Stack & Core Competencies
-- **Data Warehousing & Cloud:** Snowflake, Azure Databricks, 
+- **Data Warehousing & Cloud:** Snowflake, Azure Databricks, Informatica IDMC
 - **Big Data & Processing:** Apache Spark, PySpark, Spark SQL
 - **Languages & Querying:** Python, SQL
 - **Data Engineering:** Data Modeling, Batch & Streaming Pipelines, Performance Tuning
